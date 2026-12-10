@@ -1,4 +1,4 @@
-:root { --bg:#fff; --fg:#1f2328; --muted:#555d66; --link:#0757ba; --line:#d8dee4; }
+:root { --bg:#fff; --fg:#1f2328; --muted:#555d66; --link:#0757ba; --line:#d8dee4; color-scheme:light dark; }
 @media (prefers-color-scheme: dark) {
   :root { --bg:#0d1117; --fg:#e6edf3; --muted:#a8b1bb; --link:#79b8ff; --line:#30363d; }
 }
